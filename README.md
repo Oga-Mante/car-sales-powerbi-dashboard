@@ -2,7 +2,7 @@
 
 An interactive Power BI report on 23,906 car sales across 2022 and 2023. It shows what is driving sales growth and where the business should focus.
 
-![Overview page](images/overview.png)
+![Overview page](Images/Overview.png)
 
 ## Executive Summary
 - Sales reached $371.2M in 2023, up $70.8M (+23.6%) on 2022.
@@ -38,7 +38,7 @@ Two pages, with a page menu and Year, body style, dealer and transmission slicer
 **Details**
 - The individual sales records (car, company, model, colour, dealer, date and price) under the same KPIs and filters
 
-![Details page](images/details.png)
+![Details page](Images/Details.png)
 
 ## How to Use
 1. Download Car_Sales_BI.pbix and open it in Power BI Desktop (free from Microsoft).
@@ -65,7 +65,7 @@ One fact table (car_data, 23,906 rows) with a related calendar table (Calendar T
 
 ## Files
 - Car_Sales_BI.pbix, the Power BI report
-- images/, screenshots of each page
+- Images/, screenshots of each page
 
 ## Data Source
 Car Sales Report dataset by missionjee on Kaggle: https://www.kaggle.com/datasets/missionjee/car-sales-report
